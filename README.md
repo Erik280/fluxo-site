@@ -1,6 +1,6 @@
 # fluxo-site
 
-Site oficial de apresentação e vendas da plataforma **SeuFluxo** (`https://seufluxo.com.br`), integrado ao ambiente operacional `https://app.seufluxo.com` e apresentando o **App Mobile SeuFluxo (Android & iOS)**.
+Site oficial de apresentação e vendas da plataforma **SeuFluxo** (`https://seufluxo.com.br`), integrado ao ambiente operacional `https://app.seufluxo.com.br` e apresentando o **App Mobile SeuFluxo (Android & iOS)**.
 
 ## Stack Tecnológica
 

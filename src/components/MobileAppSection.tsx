@@ -45,7 +45,7 @@ const mobileHighlights = [
   {
     icon: ShieldCheck,
     title: 'Assinatura & Sincronização 100% Real-Time',
-    desc: 'Tudo que você responde no App Mobile aparece no mesmo milissegundo na Torre de Controle da matriz em app.seufluxo.com.',
+    desc: 'Tudo que você responde no App Mobile aparece no mesmo milissegundo na Torre de Controle da matriz em app.seufluxo.com.br.',
   },
 ]
 

@@ -268,7 +268,7 @@ export function HeroSection({ onOpenDemo }: HeroSectionProps) {
             </a>
           </div>
 
-          {/* Direct link to app.seufluxo.com */}
+          {/* Direct link to app.seufluxo.com.br */}
           <div className="mt-4 flex items-center justify-center gap-2 text-xs text-slate-400">
             <span>Já utiliza o SeuFluxo?</span>
             <a

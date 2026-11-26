@@ -304,7 +304,7 @@ export function InteractivePlatformShowcase({ onOpenDemo }: InteractivePlatformS
                   <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" />
                 </div>
                 <span className="font-mono-tech text-[11px] font-semibold text-slate-500">
-                  app.seufluxo.com / {currentModule.shortLabel.toLowerCase()}
+                  app.seufluxo.com.br / {currentModule.shortLabel.toLowerCase()}
                 </span>
                 <span className="rounded-md bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-700">
                   Interativo

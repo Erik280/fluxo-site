@@ -12,7 +12,7 @@ const faqItems = [
   },
   {
     q: 'Como funciona o Aplicativo Mobile próprio do SeuFluxo?',
-    a: 'Além do acesso web completo em app.seufluxo.com, sua equipe pode utilizar nosso aplicativo nativo para Android e iOS. Nele os atendentes recebem notificações push em tempo real, gravam e ouvem áudios, enviam fotos e PDFs, assinam mensagens automaticamente e operam o Funil Kanban de qualquer lugar.',
+    a: 'Além do acesso web completo em app.seufluxo.com.br, sua equipe pode utilizar nosso aplicativo nativo para Android e iOS. Nele os atendentes recebem notificações push em tempo real, gravam e ouvem áudios, enviam fotos e PDFs, assinam mensagens automaticamente e operam o Funil Kanban de qualquer lugar.',
   },
   {
     q: 'O SeuFluxo cobra comissão ou sobrepreço sobre as mensagens oficiais da Meta?',
